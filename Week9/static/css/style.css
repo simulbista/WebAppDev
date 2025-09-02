@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', 'Times New Roman';
+}
+
+.parent {
+    font-size: 30px;
+    min-height: 4000px;
+    padding: 30px;
+    margin: 100px;
+    position: relative;
+  }
+  
+  .child {
+    min-height: 100px;
+    border: white 1px solid;
+  }
+
+  .child-one {
+
+    /* position: static; */
+    /* position: relative;
+    left: 20px; */
+    /* position: absolute;
+    left: 20px; */
+    /* position: fixed;
+    top: 0px;
+    right: 0px;
+    width: 100%; */
+    /* position : sticky;
+    top: 0px; */
+
+
+
+
+    /* position: relative;
+    top: 10px;
+    left:20px; */
+
+    /* absolute */
+    /* removes the element from the document flow */
+    /* position: absolute; */
+    /* top within the viewport/screen */
+    /* to make this value within its parent, 
+    make the parent (anything other than static) -> relative */
+    /* top:10px; */
+
+    /* fixed */
+    /* similar to absolute but based on the viewport/screen (ignores parent) */
+    /* position: fixed;
+    top: 10px;
+    left: 100px; */
+
+    
+    /* sticky */
+     /* = relative + fixed i.e. by default its relative, it becomes fixed if it scrolls out of page */
+    /* position: sticky;
+    top:5px; */
+  }
+
+  /* .child-three{
+    position: fixed;
+    bottom : 0px;
+    width: 100%;
+  } */
+

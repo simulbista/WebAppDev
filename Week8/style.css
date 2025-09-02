@@ -1,0 +1,16 @@
+*{
+    color: white;
+}
+
+.puppy-card{
+    background-color: darkcyan;
+    display: inline-block;
+    border: 15px solid purple;
+    border-radius: 30px;
+    padding: 15px;
+    margin: 85px 40px;
+}
+
+h1{
+    color: darkcyan;
+}

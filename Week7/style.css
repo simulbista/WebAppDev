@@ -1,0 +1,12 @@
+*{
+    color: white;
+}
+
+.puppy-card{
+    background-color: darkcyan;
+    display: inline-block;
+}
+
+h1{
+    color: darkcyan;
+}
